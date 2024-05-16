@@ -1,4 +1,4 @@
-Welcome to the ReactApp wiki! - Pragyansh
+Welcome to the ReactApp wiki!
 
 React lifecycle methods are special methods in class components that allow you to run code at specific points in the lifecycle of a component. These methods can be categorized into three phases:
 
